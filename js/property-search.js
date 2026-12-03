@@ -364,6 +364,9 @@ function facts(l) {
             from_email:  d.from_email || '',
             phone:       d.phone      || '',
             property:    d.property   || '',
+            // The unit's own id (cr-lst-<n>), so the CRM links the enquiry to
+            // this exact unit rather than guessing from the address.
+            ref:         id,
             interest:    'Arrange a viewing',
             transaction: d.transaction || 'let',
             category:    d.category   || 'commercial',
